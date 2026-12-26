@@ -2,7 +2,7 @@
 
 🧑🏻‍💻 A passionate Software Engineer from Vietnam
 
-👨🏻‍🎓 Studying Software Engineering, 4th year
+
 
 <h3 align="left">Languages and Tools:</h3>
 
